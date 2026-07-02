@@ -1,4 +1,4 @@
-// 1. Store our recipe data in JavaScript objects
+//  Store our recipe data in JavaScript objects
 const recipeData = {
     "Butter Chicken (Murgh Makhani)": {
         ingredients: ["800g Chicken thighs", "2 tbsp Garam Masala", "1 cup Tomato puree", "1 cup Heavy cream", "50g Butter"],
@@ -10,14 +10,14 @@ const recipeData = {
     }
 };
 
-// 2. Grab the HTML elements we need to interact with
+//  Grab the HTML elements we need to interact with
 const modal = document.getElementById("recipe-modal");
 const closeBtn = document.querySelector(".close-btn");
 const modalTitle = document.getElementById("modal-title");
 const modalIngredients = document.getElementById("modal-ingredients");
 const modalInstructions = document.getElementById("modal-instructions");
 
-// 3. Find all "View Recipe" buttons and add a click event
+//  Find all "View Recipe" buttons and add a click event
 document.querySelectorAll(".view-btn").forEach(button => {
     button.addEventListener("click", (event) => {
         // Find the title of the card that was clicked
@@ -43,12 +43,12 @@ document.querySelectorAll(".view-btn").forEach(button => {
     });
 });
 
-// 4. Close the modal when clicking the "X" button
+//  Close the modal when clicking the "X" button
 closeBtn.addEventListener("click", () => {
     modal.style.display = "none";
 });
 
-// 5. Close the modal if clicking outside the white box
+//  Close the modal if clicking outside the white box
 window.addEventListener("click", (event) => {
     if (event.target === modal) {
         modal.style.display = "none";
